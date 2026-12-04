@@ -1,74 +1,41 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00D9FF,100:7C3AED&height=180&section=header&text=Laura%20de%20Freitas&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36"/>
+# ![Laura de Freitas — Backend Software Engineer · Java & Spring Boot](assets/profile-banner.svg)
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=Desenvolvedora+Back-End;Java+%7C+Spring+Boot+%7C+APIs+REST;Construindo+solu%C3%A7%C3%B5es+com+c%C3%B3digo+limpo" alt="Typing SVG" />
-  </a>
-</div>
+[Português (Brasil)](README.pt-BR.md)
 
-<br/>
+I’m a **Backend Software Engineer at Bradesco**, based in Recife, Brazil. I build and modernize **Java and Spring Boot** services for Open Finance and investments, with a focus on business rules and integration across systems. **2x Microsoft Azure Certified**.
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/lauradefreitas/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=lauradefreitas2&style=for-the-badge&color=00D9FF" alt="Profile views"/>
-</div>
+## Engineering at Bradesco
 
-## Oi, eu sou a Laura
+*January 2024 to present*
 
-Sou desenvolvedora Back-End, atuando como **Software Engineer no Bradesco** e morando em **Recife/PE**. Gosto de criar soluções bem estruturadas, APIs eficientes e sistemas que sejam fáceis de manter e evoluir.
+- **Open Finance · Payments with redirection.** Contributed to backend services for interbank payments and transfers in investment flows. Worked on consent handling, transaction states, integration contract validation, and error handling across systems.
+- **Open Finance · Recurring payments.** I contribute to automating transfers for investments through recurring payment consents. I evolve API contracts, handle transaction rejections, and work with other teams and architects to refactor use cases with the Strategy pattern while preserving compatibility with the existing flow.
+- **Fixed-income investments.** Develop and maintain REST APIs for investment purchases, redemptions, and cancellations. Integrate with legacy systems, validate business rules, and investigate transaction failures and inconsistencies.
+- **Azure and legacy modernization.** Contributed to migrating and adapting services to Azure while preserving business rules and legacy integrations. Use application monitoring to investigate issues across systems.
 
-Estou sempre estudando novas tecnologias, boas práticas de arquitetura, frameworks e formas melhores de transformar problemas reais em software de qualidade.
+## Featured personal project
 
-## Tecnologias e Ferramentas
+### [Policy Billing Engine](https://github.com/lauradefreitas2/policy-billing-engine)
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,mysql,mongodb,aws,nodejs,js,html,css,git&perline=5" alt="Tecnologias"/>
-</div>
+A recurring billing engine for mobile device insurance, built with **Java 21 and Spring Boot**. It models policy issuance, monthly billing, suspension and cancellation for nonpayment, and reinstatement of suspended policies once overdue balances are settled.
 
-<br/>
+- **Billing consistency.** Unique billing cycles, idempotent payment confirmations, and database row locks prevent duplicate cycles and settlements. Payment receipts and policy state changes are recorded in one transaction.
+- **Failure recovery.** Clustered Quartz jobs recover missed billing cycles. A transactional outbox publishes policy cancellation events to RabbitMQ with publisher confirms and retries. Delivery is at least once, so consumers must be able to handle duplicates.
+- **Security and verification.** Uses OAuth 2.0 with JWTs issued by Keycloak and HMAC-signed payment webhooks. Integration tests exercise concurrent payments and outbox recovery. ArchUnit checks that domain code stays independent of infrastructure.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</div>
+## Technical skills
 
-## GitHub em Números
+- **Backend and integration · Professional.** Java, Spring Boot, REST APIs, API contract evolution, and integration with distributed and legacy systems.
+- **Cloud and operations · Professional.** Microsoft Azure, application monitoring with Dynatrace, and load testing with JMeter.
+- **Architecture and processing · Personal projects.** Hexagonal architecture, domain modeling, concurrent and asynchronous processing, RabbitMQ, and Quartz.
+- **Persistence and security · Personal projects.** Spring Data JPA, Hibernate, PostgreSQL, Flyway, Spring Security, OAuth 2.0, and Keycloak.
+- **Testing and tooling · Personal projects.** Maven, JUnit, Mockito, Testcontainers, ArchUnit, JaCoCo, Docker Compose, GitHub Actions, and metrics with Micrometer and Prometheus.
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lauradefreitas2&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauradefreitas2&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</div>
+## Microsoft certifications
 
-<br/>
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Azure Data Fundamentals (DP-900)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=lauradefreitas2&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub streak"/>
-</div>
+## Contact
 
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lauradefreitas2&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
-</div>
-
-## Atualmente
-
-- Trabalhando com desenvolvimento Back-End e engenharia de software
-- Aprofundando meus estudos em Java, Spring, APIs, bancos de dados e cloud
-- Buscando evoluir em arquitetura, boas práticas e construção de soluções escaláveis
-
-<div align="center">
-  <img width="420" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Woman coding"/>
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:00D9FF,100:0D1117&height=120&section=footer"/>
+[Laura de Freitas on LinkedIn](https://www.linkedin.com/in/lauradefreitas/)
